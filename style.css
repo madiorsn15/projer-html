@@ -1,0 +1,136 @@
+/* 1. Mise en page globale */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* 2. Barre de navigation (alignée à gauche) */
+.navbar ul {
+    list-style-type: disc; /* Garde les points noirs visibles sur votre capture */
+    padding-left: 25px;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    text-decoration: underline;
+    color: blue; /* Couleur standard des liens HTML */
+}
+
+/* 3. Centrage de tout le contenu principal (Main) */
+main {
+    text-align: center; /* Centre les textes et l'image */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+/* 4. Style des titres */
+h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+/* 5. Réduction et centrage précis de l'image (Logo) */
+.menu img {
+    display: block;
+    margin: 0 auto 30px auto; /* Centre l'image et ajoute de l'espace en bas */
+    width: 200px;  /* Ajustez cette valeur pour réduire la taille selon votre besoin */
+    height: auto;
+}
+
+/* 6. Style pour la section du bas (votre classe "h1") */
+.h1 h4 {
+    text-decoration: underline;
+    margin-bottom: 5px;
+}
+
+.h1 p {
+    margin: 5px 0;
+}
+.filiere {
+    display: block;
+    unicode-bidi: isolate;
+    font-size: 16px;
+}
+.cont {
+    width: 98%;
+    text-align: left; 
+    display: block;
+    padding: 10px;
+    margin: 0 auto;
+    border-collapse: separate;
+}
+fieldset {
+    display: block;
+    min-inline-size: min-content;
+    margin-inline: 2px;
+    border-width: 2px;
+    border-style: groove;
+    border-color: gray;
+    border-image: initial;
+    padding-block: 0.35em 0.625em;
+    padding-inline: 0.75em;
+}
+
+
+form {
+    display: block;
+    margin-top: 0em;
+    unicode-bidi: isolate;
+}
+table{
+    display: table;
+    border-color: #777771;
+    box-sizing: border-box;
+    border-collapse: collapse;
+    text-indent: initial;
+    border-spacing: 0.1rem;
+    unicode-bidi: isolate;
+}
+tbody{
+    display: table-row-group;
+    vertical-align: middle;
+    unicode-bidi: isolate;
+    border-color: inherit;
+}
+tr {
+    display: table-row;
+    vertical-align: inherit;
+    unicode-bidi: isolate;
+    border-color: inherit;
+}
+td {
+    display: table-cell;
+    vertical-align: inherit;
+    unicode-bidi: isolate;
+}
+.button{
+ 
+    text-align: -webkit-center;
+    display: block;
+    unicode-bidi: isolate;
+    border-radius: 4px;
+    padding: 10px 30px;
+    font-size: 18px;
+    background-color: white;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    
+   
+    
+}
+.button:hover {
+   background-color: #f0f0f0;
+    border-color: #333;
+}
+
